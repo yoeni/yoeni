@@ -4,6 +4,8 @@ I'm a full stack developer who likes building things people can actually use.
 
 <img src="icons/map-pin.svg" width="16" align="center" alt=""> &nbsp;Tekirdağ, Türkiye
 
+If you like what I make, you can [support my work](https://kreosus.com/epikturus).
+
 <br>
 
 <img src="icons/typescript.svg" width="24" alt="TypeScript" title="TypeScript"> &nbsp;
